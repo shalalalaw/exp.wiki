@@ -1,5 +1,3 @@
-# Fractal DAO
-
 ## Introduction
 Welcome to Fractal DAO, a trailblazing Decentralized Autonomous Organization dedicated to empowering lawyers from solo and small law firms. Fractal provides a grassroots platform for these legal professionals to collaboratively develop customized technology, democratizing access to resources that would typically be unaffordable.
 
