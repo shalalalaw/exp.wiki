@@ -11,7 +11,7 @@ At the core of Fractal's philosophy is the idea of community ownership of the pr
 Fractal is also exploring various legal abstractions for its structure, including for-profit cooperatives, Public Benefit (PB) LLCs, and PB C-Corps. The final decision will be influenced by the chosen governance and technical frameworks, ensuring legal compliance and operational efficiency.
 
 ## Task Points System and DAO Rewards Bot
-Fractal implements a unique Task Points System, which uses a comprehensive metric-based approach to reward members for their contributions. An automated DAO Rewards Bot facilitates the calculation of these rewards, ensuring fairness and transparency. For detailed information on this system, please visit the [Task Points System of Fractal](https://txhq.org/dedoes) page.
+Fractal implements a unique Task Points System, which uses a comprehensive metric-based approach to reward members for their contributions. An automated DAO Rewards Bot facilitates the calculation of these rewards, ensuring fairness and transparency. For detailed information on this system, please visit the [Task Points System of Fractal](https://github.com/shalalalaw/exp/wiki/Task-Points-System-of-Fractal) page.
 
 ## Quick Links
 * [Aragon](https://txhq.org/dedoes)
