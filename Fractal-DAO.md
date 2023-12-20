@@ -14,9 +14,11 @@ Fractal is also exploring various legal abstractions for its structure, includin
 Fractal implements a unique Task Points System, which uses a comprehensive metric-based approach to reward members for their contributions. An automated DAO Rewards Bot facilitates the calculation of these rewards, ensuring fairness and transparency. For detailed information on this system, please visit the [Task Points System of Fractal](https://txhq.org/dedoes) page.
 
 ## Quick Links
-- [DAO Rewards Bot Usage Guide](https://txhq.org/discord)
-- [The DAO](https://txhq.org/github)
-- [Charmverse](https://txhq.org/charmverse)
+* [Aragon](https://txhq.org/dedoes)
+* [DAO's Discord](https://txhq.org/discord)
+* [DAO's GitHub](https://txhq.org/github)
+* [Charmverse](https://txhq.org/charmverse)
+
 
 ## Conclusion
 Fractal DAO is more than just an organization; it's a movement towards a technologically empowered legal community, where innovation is accessible to all. By embracing decentralized governance and cooperative development, Fractal stands at the forefront of legal tech innovation.
