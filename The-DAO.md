@@ -1,16 +1,24 @@
-Currently exploring technical and abstract options. 
+# Fractal DAO
 
-Technical options include Aragon Client, DAOStack, DAOHAUS, and others. Current preference is Aragon.
+## Introduction
+Welcome to Fractal DAO, a trailblazing Decentralized Autonomous Organization dedicated to empowering lawyers from solo and small law firms. Fractal provides a grassroots platform for these legal professionals to collaboratively develop customized technology, democratizing access to resources that would typically be unaffordable.
 
-Abstract options on the technical layer include reputation stakes, one-member-one-vote, and one-share-one-vote. Current front runners are reputation and one-member-one-vote.
+## Exploring Technical and Abstract Options
+Fractal is actively exploring various technical options to optimize its functionality and governance. This includes platforms like Aragon Client, DAOStack, and DAOHAUS, with a current preference for Aragon. In terms of governance structures, Fractal is considering models like reputation stakes, one-member-one-vote, and one-share-one-vote, leaning towards reputation-based and one-member-one-vote systems. These explorations are aimed at creating a decentralized, inclusive environment where every member can contribute meaningfully.
 
-> The thought is that the community will share ownership of the primary structure, which can then launch subprojects in partnerships with others and in manners which can reward others appropriately for their contributions. Think decentralized, big, legal tech.
+## Community Ownership and Subprojects
+At the core of Fractal's philosophy is the idea of community ownership of the primary structure. This approach allows for launching subprojects in partnership with others, rewarding contributors appropriately. The vision is to foster decentralized, large-scale legal tech initiatives that resonate with our collaborative ethos.
 
-Abstractions on the legal layer include for-profit coop, (PB?) LLC, and (PB?) C-Corp. This decision seems likely to flow from other decisions about structure.
+## Legal Structure Abstractions
+Fractal is also exploring various legal abstractions for its structure, including for-profit cooperatives, Public Benefit (PB) LLCs, and PB C-Corps. The final decision will be influenced by the chosen governance and technical frameworks, ensuring legal compliance and operational efficiency.
 
-## Quick Links:
+## Task Points System and DAO Rewards Bot
+Fractal implements a unique Task Points System, which uses a comprehensive metric-based approach to reward members for their contributions. An automated DAO Rewards Bot facilitates the calculation of these rewards, ensuring fairness and transparency. For detailed information on this system, please visit the [Task Points System of Fractal](https://txhq.org/dedoes) page.
 
-* https://txhq.org/dedoes
-* https://txhq.org/discord
-* https://txhq.org/github
-* https://txhq.org/charmverse
+## Quick Links
+- [DAO Rewards Bot Usage Guide](https://txhq.org/discord)
+- [The DAO](https://txhq.org/github)
+- [Charmverse](https://txhq.org/charmverse)
+
+## Conclusion
+Fractal DAO is more than just an organization; it's a movement towards a technologically empowered legal community, where innovation is accessible to all. By embracing decentralized governance and cooperative development, Fractal stands at the forefront of legal tech innovation.
